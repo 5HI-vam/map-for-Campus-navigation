@@ -1,0 +1,14 @@
+{
+    "cSpell.words": [
+        "ngraph",
+        "locationfound",
+        "Pathfinding",
+        "basemaps",
+        "cartocdn",
+        "latlng",
+        "react-leaflet",
+        "postgis",
+        "ST_Distance",
+        "ST_MakePoint"
+    ]
+}
